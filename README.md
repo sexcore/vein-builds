@@ -10,3 +10,4 @@ before it judges, and names its limits plainly.
 
 MIT licence, see [LICENSE](LICENSE).
 | [twin-canary](twin-canary/) | GenLayer Intelligent Contract: twin-page steering test for validator juries. Identical visible text, different hidden text, typed answers, HELD or STEERED. Studio schema verified, deploy queued. |
+| [greybox-sentinel](greybox-sentinel/) | GenLayer Intelligent Contract: hidden-text and cloaking auditor for evidence pages. Visible and hidden text split, divergence measured, verdict CLEAN, SUSPICIOUS, POISONED, or UNDECIDABLE under code clamps. Deployed on Studio, chain 61999: `0xb849212Df0418761CD68Fc4eA0bC4E6c12120B43` |
